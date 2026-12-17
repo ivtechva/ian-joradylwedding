@@ -1,0 +1,6 @@
+{
+  "name": "Ian & Joradyl Wedding Celebration",
+  "description": "Official wedding celebration website for Ian and Joradyl on February 6, 2027 in Antipolo City. Includes ceremony & reception venue details, attire guide, entourage, event timeline, directions, FAQs, and RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
